@@ -6,7 +6,7 @@ The tool reads an application row from a Google Sheet, sends the job description
 
 ## Why I Built This
 
-Tailoring a resume for every internship can become repetitive and time-consuming. I built this project to automate the mechanical parts of that workflow while keeping the candidate's real experience as the only source of truth.
+Tailoring a resume for every internship can become repetitive and time-consuming. I built this project to automate the mechanical parts of that workflow while keeping my real experience as the only source of truth.
 
 The system is designed to:
 
@@ -255,16 +255,3 @@ Possible future improvements include:
 └── internship-automation.gs
 ```
 
-## Demo
-
-A short demo GIF or video can be added here showing:
-
-1. selecting a job row
-2. opening the custom menu
-3. generating the resume
-4. viewing the resulting Google Doc and PDF
-5. seeing the generated links appear in the tracker
-
-## Author
-
-Built as a personal workflow automation project to make internship applications faster, more consistent, and easier to manage.
